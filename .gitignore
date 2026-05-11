@@ -1,0 +1,50 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual envs and local packages
+env/
+venv/
+.venv/
+envs/
+Cache/
+
+# Runtime outputs
+outputs/
+reports/
+*.log
+*.out.log
+*.err.log
+tmp_*.wav
+tmp_*.mp3
+tmp_*.flac
+tmp_*.m4a
+
+# Audio and media assets
+voice1/
+voices/
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+*.aac
+*.mp4
+*.mov
+*.mkv
+
+# Local tools and binaries
+tools/
+*.zip
+*.7z
+*.tar.gz
+*.dll
+*.exe
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
